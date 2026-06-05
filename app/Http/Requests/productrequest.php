@@ -28,4 +28,18 @@ class ProductRequest extends FormRequest
             'stock' => 'required|integer',
         ];
     }
+
+    public function messages(): array
+    {
+        return [
+            'name.required' => 'Nama product wajib diisi',
+            'name.string' => 'Nama product harus berupa string',
+            'name.max' => 'Nama roduct tidak boleh lebih dari 255 kata',
+            'price.required' => 'Harga product wajib diisi',
+            'price.numeric' => 'Harga product harus berupa angka',
+            'stock.required' => 'Stock productwajib diisi',
+            'stock.integer' => 'Stock product harus berupa angka',
+            'stock.min' => 'Stock product minimal 0',
+        ];
+    }
 }

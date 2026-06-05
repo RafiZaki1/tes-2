@@ -23,7 +23,7 @@ class CheckRole
         if ($request->user()->role !== $roleRequired) {
             return response()->json([
                 'success' => false,
-                'message' => 'Akses ditolak! Halaman ini hanya boleh diakses oleh ' . ucfirst($roleRequired) . '.'
+                'message' => 'Akses ditolak! Halaman ini hanya diakses oleh ' . ucfirst($roleRequired) . '.'
             ], 403); 
         }
         return $next($request);
