@@ -30,7 +30,8 @@ class OrderController extends Controller
                     'nama_produk'      => $receipt['product_name'] ?? null,
                     'sisa_stok'        => $receipt['remaining_stock'] ?? null,
                     'jumlah_pembelian' => $receipt['purchased_quantity'] ?? null,
-                    'id_pembeli'       => $receipt['buyer_id'] ?? null
+                    'id_pembeli'       => $receipt['buyer_id'] ?? null,
+                    'status'           => $receipt['remaining_stock'] <= 0 ? 'stok tidak tersedia' : 'stok tersedia'
                 ]
             ], 200);
 

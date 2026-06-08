@@ -16,6 +16,11 @@ class Product extends Model
         'status',
     ];
 
+    protected $hidden = [
+        'status' => 'stok tidak tersedia',
+        'status' => 'stok tersedia',
+    ];
+
 
     protected $casts = [
         'price' => 'integer',
