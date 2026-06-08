@@ -26,6 +26,7 @@ class ProductRequest extends FormRequest
             'name'  => 'required|string|max:255',
             'price' => 'required|numeric',
             'stock' => 'required|integer',
+            'status' => 'required|string|in:aktif,tidak aktif',
         ];
     }
 

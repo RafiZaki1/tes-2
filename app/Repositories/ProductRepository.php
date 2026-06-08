@@ -29,6 +29,7 @@ class ProductRepository implements ProductRepositoryInterface
             'name' => $data['name'],
             'price' => $data['price'],
             'stock' => $data['stock'],
+            'status' => $data['status'],
         ]);
 
         Cache::forget($this->cacheKey);
