@@ -30,7 +30,6 @@ class OrderController extends Controller
                     'nama_produk'      => $receipt['product_name'] ?? null,
                     'sisa_stok'        => $receipt['remaining_stock'] ?? null,
                     'jumlah_pembelian' => $receipt['purchased_quantity'] ?? null,
-                    'status'           => 'completed',
                     'id_pembeli'       => $receipt['buyer_id'] ?? null
                 ]
             ], 200);

@@ -15,4 +15,10 @@ class Product extends Model
         'stock',
         'status',
     ];
+
+
+    protected $casts = [
+        'price' => 'integer',
+        'stock' => 'integer',
+    ];
 }

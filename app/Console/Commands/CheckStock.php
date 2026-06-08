@@ -26,9 +26,9 @@ class CheckStock extends Command
         $emptyProducts = \App\Models\Product::where('stock', 0)->where('status: aktif');
 
         foreach($emptyProducts as $product) {
-            $product->status = 'tidak aktif';
+            $product->status = 'tidak_aktif';
             $product->save();
-            
+
              $this->info("Produk '" . $product->name . "' sudah habis terjual dan statusnya diubah menjadi 'tidak aktif'.");
         }
     }

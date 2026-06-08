@@ -19,6 +19,7 @@ class tes extends JsonResource
             'name' => $this->name,
             'price' => $this->price,
             'stock' => $this->stock,
+            'status' => $this->status,
         ];
     }
 }
