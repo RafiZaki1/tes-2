@@ -19,7 +19,7 @@ class tes extends JsonResource
             'name' => $this->name,
             'price' => $this->price,
             'stock' => $this->stock,
-            'status' => $this->status,
+            'status' => $this->stock <= 0 ? 'stok tidak tersedia' : 'stok tersedia'
         ];
     }
 }
