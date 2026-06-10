@@ -17,8 +17,8 @@ return new class extends Migration
             $table->integer('price');
             $table->integer('stock');
             $table->string('status')->default('stok tersedia');
-            $table->softDeletes();
             $table->timestamps();
+            $table->softDeletes();
         });
     }
 
